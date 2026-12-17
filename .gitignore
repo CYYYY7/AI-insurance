@@ -1,0 +1,37 @@
+# ============ 敏感配置：绝对不传 ============
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# ============ IDE / 工具 ============
+.idea/
+.vscode/
+*.iml
+PyCharmHome/
+.workbuddy/
+
+# ============ 前端构建产物 / 依赖 ============
+node_modules/
+dist/
+*.tsbuildinfo
+
+# ============ 日志 / 系统文件 ============
+*.log
+.DS_Store
+Thumbs.db
+
+# ============ 大体积原始数据（如需附带示例数据，删掉下面这行） ============
+**/data/raw/
